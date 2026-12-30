@@ -1,0 +1,226 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Level Cap: "
+msgstr "Предел уровня: "
+
+msgid "Limit Talent"
+msgstr "Ограниченный талант"
+
+msgid "Stat cap"
+msgstr "Предел характеристики"
+
+msgid "At cap"
+msgstr "Достигнут предел"
+
+msgid "Talent weights (%)"
+msgstr "Вес таланта (%)"
+
+msgid "Cap scale"
+msgstr "Шкала шкалы"
+
+msgid "CapScale: a stat's race cap is the race's XP multiplier for it times this, plus Cap shift."
+msgstr "CapScale: расовый предел равен множителю опыта навыка, умноженному на это значение, плюс смещение."
+
+msgid "Cap shift"
+msgstr "Сдвиг шасси"
+
+msgid "CapShift: added to every race cap."
+msgstr "CapShift: прибавляется ко всем расовым пределам."
+
+msgid "Lowest cap"
+msgstr "Минимальный предел"
+
+msgid "CapMin: no race cap is below this."
+msgstr "CapMin: минимальный расовый предел."
+
+msgid "Highest cap"
+msgstr "Максимальный предел"
+
+msgid "CapMax: no race cap is above this, and no training goes past it (an entry's own cap may be higher)."
+msgstr "CapMax: верхний предел для всех рас и тренировок. Отдельный навык может иметь более высокий предел."
+
+msgid "Over-cap protection"
+msgstr "Защита от превышения пределов"
+
+msgid "ProtectGap: a stat this far or more above its cap is left alone and still trains; -1 off."
+msgstr "ProtectGap: если навык превышает предел на это значение или больше, он сохраняется и продолжает расти. Для отключения укажите -1."
+
+msgid "Lazy: skills"
+msgstr "Ленивый: навыки"
+
+msgid "LazySkills: how many skills a Lazy character trains slower."
+msgstr "LazySkills: сколько навыков ленивый персонаж тренирует медленнее."
+
+msgid "Lazy: rate"
+msgstr "Ленивый: ставка"
+
+msgid "LazyRate: their XP multiplier."
+msgstr "LazyRate: их множитель XP."
+
+msgid "Loser: skills"
+msgstr "Неудачник: навыки"
+
+msgid "LoserSkills: how many skills a Loser trains much slower."
+msgstr "Навыки неудачника: сколько навыков неудачник тренирует гораздо медленнее."
+
+msgid "Loser: rate"
+msgstr "Проигравший: Rate"
+
+msgid "LoserRate: a Loser's XP multiplier on every other skill."
+msgstr "LoserRate: множитель XP для каждого другого навыка."
+
+msgid "Loser: skill rate"
+msgstr "Проигравший: уровень мастерства"
+
+msgid "LoserSkillRate: the XP multiplier of a Loser's worst skills."
+msgstr "LoserSkillRate: множитель XP худших навыков неудачника."
+
+msgid "Diligent: skills"
+msgstr "Прилежный: навыки"
+
+msgid "DiligentSkills: how many skills a Diligent character trains faster."
+msgstr "DiligentSkills: как много навыков прилежный персонаж тренирует быстрее"
+
+msgid "Diligent: rate"
+msgstr "Прилежный: ставка"
+
+msgid "DiligentRate: their XP multiplier."
+msgstr "DiligentRate: их множитель XP."
+
+msgid "Genius: skills"
+msgstr "Гений: навыки"
+
+msgid "GeniusSkills: how many skills a Genius trains much faster."
+msgstr "Навыки гения: сколько навыков гений тренирует намного быстрее."
+
+msgid "Genius: rate"
+msgstr "Гениальность: скорость"
+
+msgid "GeniusRate: their XP multiplier."
+msgstr "GeniusRate: их множитель XP."
+
+msgid "Genius: cap breaks"
+msgstr "Оригинальное название: Cap Breaks"
+
+msgid "GeniusBreakCount: how many of those skills get a higher cap."
+msgstr "GeniusBreakCount: сколько из этих навыков имеют более высокий предел."
+
+msgid "Genius: cap break"
+msgstr "Оригинальное название: Cap Break"
+
+msgid "GeniusBreakMult: their cap is the race cap times this."
+msgstr "GeniusBreakMult: множитель расового предела для гениев."
+
+msgid "Superhuman: cap breaks"
+msgstr "Оригинальное название: Superhuman: Cap Breaks"
+
+msgid "SuperBreakCount: how many skills of a Superhuman get a higher cap."
+msgstr "SuperBreakCount: число навыков сверхчеловека с повышенным пределом."
+
+msgid "Superhuman: cap break"
+msgstr "Сверхчеловеческий: Cap Break"
+
+msgid "SuperBreakMult: their cap is the race cap times this."
+msgstr "SuperBreakMult: множитель расового предела для сверхлюдей."
+
+msgid "Skill correlation jitter"
+msgstr "Коэффициенты навыков JITTER"
+
+msgid "CorrelationJitter: randomness added when a talent's skills are drawn by their [Correlation]."
+msgstr "КорреляцияДжиттер: случайность добавляется, когда навыки таланта привлекаются их [Correlation]."
+
+msgid "Normal"
+msgstr "Нормальная норма"
+
+msgid "Weight of the Normal talent."
+msgstr "Вес нормального таланта."
+
+msgid "Lazy"
+msgstr "ленивый"
+
+msgid "Weight of the Lazy talent."
+msgstr "Вес ленивого таланта."
+
+msgid "Diligent"
+msgstr "прилежный"
+
+msgid "Weight of the Diligent talent."
+msgstr "Вес прилежного таланта."
+
+msgid "Loser"
+msgstr "неудачник"
+
+msgid "Weight of the Loser talent."
+msgstr "Вес таланта неудачника."
+
+msgid "Genius"
+msgstr "Гений"
+
+msgid "Weight of the Genius talent."
+msgstr "Вес гениального таланта."
+
+msgid "Superhuman"
+msgstr "Сверхчеловек"
+
+msgid "Weight of the Superhuman talent."
+msgstr "Вес сверхчеловеческого таланта."
+
+msgid "Slave is Loser (%)"
+msgstr "Раб - неудачник (%)"
+
+msgid "SlaveLoserPercent: chance that a slave rolls Loser; a slave that does not never rolls it."
+msgstr "Случайность, что раб катит Проигравшего; раб, который никогда не катит его."
+
+msgid "Player XP rate"
+msgstr "Игровой плеер XP"
+
+msgid "PlayerExpRate: multiplies every XP gain of player characters."
+msgstr "PlayerExpRate: умножает каждый выигрыш XP игроков."
+
+msgid "NPC XP rate"
+msgstr "NPC XP ставка"
+
+msgid "NpcExpRate: multiplies every XP gain of other characters."
+msgstr "NpcExpRate: умножает каждый прирост XP других персонажей."
+
+msgid "Log talents"
+msgstr "Лог таланты"
+
+msgid "WriteLog: log the talents rolled and the ini's problems."
+msgstr "WriteLog: log the talents rolled and the ini’s problems (недоступная ссылка — история)."
+
+msgid "Player characters only"
+msgstr "Игровые персонажи только"
+
+msgid "Port option. On: only player characters get caps, talents and XP rates (the original: everyone)."
+msgstr "При включении пределы, таланты и множители опыта действуют только на персонажей игрока. В оригинале они действуют на всех."
+
+msgid "Panel lines"
+msgstr "Панельные линии"
+
+msgid "Port option. Lines in the HUD's character panel: 1 the cap range, 2 also the stats at their cap; 0 none."
+msgstr "Панель персонажа: 1 — диапазон пределов, 2 — также навыки на пределе, 0 — скрыть."
+
+msgid " + matched + "
+msgstr " + согласованный + "
+
+msgid "special char match (id)"
+msgstr "Специальный char match (id)"
+
+msgid "special char match (name)"
+msgstr "Специальный char match (название)"
+
+msgid "override match (stats)"
+msgstr "Override match (обсуждение)"
+
+msgid "override match (id)"
+msgstr "Override match (недоступная ссылка)"
+
+msgid "override match (name)"
+msgstr "Override match (название)"
+
+msgid "default "
+msgstr "по умолчанию "

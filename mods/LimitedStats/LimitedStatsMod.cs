@@ -20,6 +20,7 @@ public sealed class LimitedStatsMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         var settings = new LimitedStatsSettings();
         var config = TalentConfig.Load(FindFile(context, "LimitTalent.ini"), settings, context.Log);
         var gui = GuiConfig.Load(FindFile(context, "StatGUI.ini"), context.Log);
